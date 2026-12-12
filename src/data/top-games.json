@@ -3,15 +3,15 @@
   "games": [
     {
       "rank": 1,
-      "name": "Anime Pixel Legends",
-      "slug": "anime-pixel-legends",
+      "name": "99 Nights in the Forest",
+      "slug": "99-nights-in-the-forest",
       "covered": false,
-      "developer": "FairsGames",
-      "placeId": "127888232241302",
-      "universeId": "10774764208",
-      "playing": 988503,
-      "players": "989K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-15105051c95cacac7c0221159df255e3/256/256/Image/Png/noFilter"
+      "developer": "Grandma's Favourite Games",
+      "placeId": "79546208627805",
+      "universeId": "7326934954",
+      "playing": 887125,
+      "players": "887K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-a368c7e179ae4b0a6757cf945a028420/256/256/Image/Png/noFilter"
     },
     {
       "rank": 2,
@@ -21,21 +21,21 @@
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 633488,
-      "players": "633K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-6da904dd7942f4234e08dbd3a9aeadd5/256/256/Image/Png/noFilter"
+      "playing": 811133,
+      "players": "811K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-c8eba3f48a5c9434e9f4496871f6445b/256/256/Image/Png/noFilter"
     },
     {
       "rank": 3,
-      "name": "Brookhaven RP",
-      "slug": "brookhaven-rp",
+      "name": "Anime Pixel Legends",
+      "slug": "anime-pixel-legends",
       "covered": false,
-      "developer": "Brookhaven by Voldex",
-      "placeId": "4924922222",
-      "universeId": "1686885941",
-      "playing": 494987,
-      "players": "495K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-8f854b6f28a58adeb23dd20be763601e/256/256/Image/Png/noFilter"
+      "developer": "FairsGames",
+      "placeId": "127888232241302",
+      "universeId": "10774764208",
+      "playing": 682633,
+      "players": "683K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-15105051c95cacac7c0221159df255e3/256/256/Image/Png/noFilter"
     },
     {
       "rank": 4,
@@ -45,69 +45,69 @@
       "developer": "Uplift Games",
       "placeId": "920587237",
       "universeId": "383310974",
-      "playing": 375111,
-      "players": "375K playing",
+      "playing": 675931,
+      "players": "676K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-e054340c55906809d1f4c31a4b5b8fd0/256/256/Image/Png/noFilter"
     },
     {
       "rank": 5,
+      "name": "Brookhaven RP",
+      "slug": "brookhaven-rp",
+      "covered": false,
+      "developer": "Brookhaven by Voldex",
+      "placeId": "4924922222",
+      "universeId": "1686885941",
+      "playing": 666673,
+      "players": "667K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-8f854b6f28a58adeb23dd20be763601e/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "name": "Fisch",
+      "slug": "fisch",
+      "covered": false,
+      "developer": "Fisching",
+      "placeId": "16732694052",
+      "universeId": "5750914919",
+      "playing": 340106,
+      "players": "340K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-0debf0b10b5d1c23697a1635ddd6cd52/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
       "name": "Blox Fruits",
       "slug": "blox-fruits",
       "covered": true,
       "developer": "Gamer Robot Inc",
       "placeId": "2753915549",
       "universeId": "994732206",
-      "playing": 370165,
-      "players": "370K playing",
+      "playing": 329139,
+      "players": "329K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 6,
-      "name": "RIVALS",
-      "slug": "rivals",
-      "covered": false,
-      "developer": "Nosniy Games",
-      "placeId": "17625359962",
-      "universeId": "6035872082",
-      "playing": 341609,
-      "players": "342K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-b5ee500eb1d7eb8d9245b731605f4758/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "name": "Dandy's World",
       "slug": "dandy-s-world",
       "covered": false,
       "developer": "BlushCrunch Studio",
       "placeId": "16116270224",
       "universeId": "5569032992",
-      "playing": 314332,
-      "players": "314K playing",
+      "playing": 308029,
+      "players": "308K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-76e2e487be5c96406d07e521f6c0612d/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Snipe For Animals",
       "slug": "snipe-for-animals",
       "covered": false,
       "developer": "Marde Studios",
       "placeId": "134649509355224",
       "universeId": "10776692342",
-      "playing": 219988,
-      "players": "220K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-3467425e27cbfcef270f0a273dc744d4/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 9,
-      "name": "99 Nights in the Forest",
-      "slug": "99-nights-in-the-forest",
-      "covered": false,
-      "developer": "Grandma's Favourite Games",
-      "placeId": "79546208627805",
-      "universeId": "7326934954",
-      "playing": 203612,
-      "players": "204K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-56bf01c094511178285e3dadfcf02d81/256/256/Image/Png/noFilter"
+      "playing": 243800,
+      "players": "244K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-caff863df90c35293773b276f7f734cf/256/256/Image/Png/noFilter"
     },
     {
       "rank": 10,
@@ -117,8 +117,8 @@
       "developer": "Nikilis",
       "placeId": "142823291",
       "universeId": "66654135",
-      "playing": 186630,
-      "players": "187K playing",
+      "playing": 237013,
+      "players": "237K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     }
   ]
