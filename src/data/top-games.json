@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "games": [
     {
       "rank": 1,
@@ -9,8 +9,8 @@
       "developer": "FairsGames",
       "placeId": "127888232241302",
       "universeId": "10774764208",
-      "playing": 872589,
-      "players": "873K playing",
+      "playing": 1128897,
+      "players": "1.1M playing",
       "icon": "https://tr.rbxcdn.com/180DAY-15105051c95cacac7c0221159df255e3/256/256/Image/Png/noFilter"
     },
     {
@@ -21,8 +21,8 @@
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 506254,
-      "players": "506K playing",
+      "playing": 770892,
+      "players": "771K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-c8eba3f48a5c9434e9f4496871f6445b/256/256/Image/Png/noFilter"
     },
     {
@@ -33,8 +33,8 @@
       "developer": "Brookhaven by Voldex",
       "placeId": "4924922222",
       "universeId": "1686885941",
-      "playing": 451597,
-      "players": "452K playing",
+      "playing": 417060,
+      "players": "417K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-8f854b6f28a58adeb23dd20be763601e/256/256/Image/Png/noFilter"
     },
     {
@@ -45,8 +45,8 @@
       "developer": "Uplift Games",
       "placeId": "920587237",
       "universeId": "383310974",
-      "playing": 333847,
-      "players": "334K playing",
+      "playing": 335547,
+      "players": "336K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-e054340c55906809d1f4c31a4b5b8fd0/256/256/Image/Png/noFilter"
     },
     {
@@ -57,69 +57,69 @@
       "developer": "Gamer Robot Inc",
       "placeId": "2753915549",
       "universeId": "994732206",
-      "playing": 221643,
-      "players": "222K playing",
+      "playing": 323538,
+      "players": "324K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/256/256/Image/Png/noFilter"
     },
     {
       "rank": 6,
-      "name": "Murder Mystery 2",
-      "slug": "murder-mystery-2",
-      "covered": false,
-      "developer": "Nikilis",
-      "placeId": "142823291",
-      "universeId": "66654135",
-      "playing": 201768,
-      "players": "202K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 7,
       "name": "Snipe For Animals",
       "slug": "snipe-for-animals",
       "covered": false,
       "developer": "Marde Studios",
       "placeId": "134649509355224",
       "universeId": "10776692342",
-      "playing": 185393,
-      "players": "185K playing",
+      "playing": 225766,
+      "players": "226K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-b8aff7c90ed29b16c5c7984b2bcd4dd2/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "99 Nights in the Forest",
       "slug": "99-nights-in-the-forest",
       "covered": false,
       "developer": "Grandma's Favourite Games",
       "placeId": "79546208627805",
       "universeId": "7326934954",
-      "playing": 175952,
-      "players": "176K playing",
+      "playing": 198390,
+      "players": "198K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 9,
-      "name": "Dandy's World",
-      "slug": "dandy-s-world",
+      "rank": 8,
+      "name": "Murder Mystery 2",
+      "slug": "murder-mystery-2",
       "covered": false,
-      "developer": "BlushCrunch Studio",
-      "placeId": "16116270224",
-      "universeId": "5569032992",
-      "playing": 153866,
-      "players": "154K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-76e2e487be5c96406d07e521f6c0612d/256/256/Image/Png/noFilter"
+      "developer": "Nikilis",
+      "placeId": "142823291",
+      "universeId": "66654135",
+      "playing": 185048,
+      "players": "185K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "RIVALS",
       "slug": "rivals",
       "covered": false,
       "developer": "Nosniy Games",
       "placeId": "17625359962",
       "universeId": "6035872082",
-      "playing": 153167,
-      "players": "153K playing",
+      "playing": 172266,
+      "players": "172K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-b5ee500eb1d7eb8d9245b731605f4758/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "name": "Fisch",
+      "slug": "fisch",
+      "covered": false,
+      "developer": "Fisching",
+      "placeId": "16732694052",
+      "universeId": "5750914919",
+      "playing": 151299,
+      "players": "151K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-0debf0b10b5d1c23697a1635ddd6cd52/256/256/Image/Png/noFilter"
     }
   ]
 }
