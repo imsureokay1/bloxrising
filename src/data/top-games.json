@@ -9,9 +9,9 @@
       "developer": "FairsGames",
       "placeId": "127888232241302",
       "universeId": "10774764208",
-      "playing": 672729,
-      "players": "673K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-816d165d277a19e37c6915e53d21a9d4/256/256/Image/Png/noFilter"
+      "playing": 862484,
+      "players": "862K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-fb54d7dc4f71009429df57813b421f1e/256/256/Image/Png/noFilter"
     },
     {
       "rank": 2,
@@ -21,9 +21,9 @@
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 541330,
-      "players": "541K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-c8eba3f48a5c9434e9f4496871f6445b/256/256/Image/Png/noFilter"
+      "playing": 806135,
+      "players": "806K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-4076168360aeb9e17d6498e48dfce4f4/256/256/Image/Png/noFilter"
     },
     {
       "rank": 3,
@@ -33,69 +33,69 @@
       "developer": "Brookhaven by Voldex",
       "placeId": "4924922222",
       "universeId": "1686885941",
-      "playing": 420025,
-      "players": "420K playing",
+      "playing": 409483,
+      "players": "409K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/256/256/Image/Png/noFilter"
     },
     {
       "rank": 4,
-      "name": "Adopt Me!",
-      "slug": "adopt-me",
-      "covered": false,
-      "developer": "Uplift Games",
-      "placeId": "920587237",
-      "universeId": "383310974",
-      "playing": 389872,
-      "players": "390K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 5,
-      "name": "Murder Mystery 2",
-      "slug": "murder-mystery-2",
-      "covered": false,
-      "developer": "Nikilis",
-      "placeId": "142823291",
-      "universeId": "66654135",
-      "playing": 291481,
-      "players": "291K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 6,
       "name": "Blox Fruits",
       "slug": "blox-fruits",
       "covered": true,
       "developer": "Gamer Robot Inc",
       "placeId": "2753915549",
       "universeId": "994732206",
-      "playing": 262541,
-      "players": "263K playing",
+      "playing": 376365,
+      "players": "376K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 7,
-      "name": "Dandy's World",
-      "slug": "dandy-s-world",
+      "rank": 5,
+      "name": "Adopt Me!",
+      "slug": "adopt-me",
       "covered": false,
-      "developer": "BlushCrunch Studio",
-      "placeId": "16116270224",
-      "universeId": "5569032992",
-      "playing": 203171,
-      "players": "203K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-587e6a385ba1ae0876b5f805e3201ce2/256/256/Image/Png/noFilter"
+      "developer": "Uplift Games",
+      "placeId": "920587237",
+      "universeId": "383310974",
+      "playing": 311059,
+      "players": "311K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "name": "Murder Mystery 2",
+      "slug": "murder-mystery-2",
+      "covered": false,
+      "developer": "Nikilis",
+      "placeId": "142823291",
+      "universeId": "66654135",
+      "playing": 244637,
+      "players": "245K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
       "name": "RIVALS",
       "slug": "rivals",
       "covered": false,
       "developer": "Nosniy Games",
       "placeId": "17625359962",
       "universeId": "6035872082",
-      "playing": 201250,
-      "players": "201K playing",
+      "playing": 241138,
+      "players": "241K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "name": "99 Nights in the Forest",
+      "slug": "99-nights-in-the-forest",
+      "covered": false,
+      "developer": "Grandma's Favourite Games",
+      "placeId": "79546208627805",
+      "universeId": "7326934954",
+      "playing": 225810,
+      "players": "226K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
     },
     {
       "rank": 9,
@@ -105,21 +105,21 @@
       "developer": "Marde Studios",
       "placeId": "134649509355224",
       "universeId": "10776692342",
-      "playing": 191413,
-      "players": "191K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-ae2107186b42069cd28c0b7cf7679aed/256/256/Image/Png/noFilter"
+      "playing": 221839,
+      "players": "222K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-c9e1f6f1bd4e45b3bd526e466a46fbec/256/256/Image/Png/noFilter"
     },
     {
       "rank": 10,
-      "name": "99 Nights in the Forest",
-      "slug": "99-nights-in-the-forest",
+      "name": "Chop a Tree and Grow an Egg",
+      "slug": "chop-a-tree-and-grow-an-egg",
       "covered": false,
-      "developer": "Grandma's Favourite Games",
-      "placeId": "79546208627805",
-      "universeId": "7326934954",
-      "playing": 157464,
-      "players": "157K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
+      "developer": "CloudyHouse Studio",
+      "placeId": "86473586185495",
+      "universeId": "10774649708",
+      "playing": 142108,
+      "players": "142K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-ae60ef731c863096246ea209caa608a2/256/256/Image/Png/noFilter"
     }
   ]
 }
