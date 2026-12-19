@@ -3,51 +3,51 @@
   "games": [
     {
       "rank": 1,
-      "name": "Steal An Egg",
-      "slug": "steal-an-egg",
-      "covered": true,
-      "developer": "and Collect Rare Pets",
-      "placeId": "107778070777162",
-      "universeId": "10563114921",
-      "playing": 3501853,
-      "players": "3.5M playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-e55eed6f709a22a7e4e0cc41c8d3e8c6/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 2,
       "name": "Anime Pixel Legends",
       "slug": "anime-pixel-legends",
       "covered": false,
       "developer": "FairsGames",
       "placeId": "127888232241302",
       "universeId": "10774764208",
-      "playing": 871215,
-      "players": "871K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-4661e829e59f44bd1dede08419d07091/256/256/Image/Png/noFilter"
+      "playing": 882740,
+      "players": "883K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "name": "Brookhaven RP",
       "slug": "brookhaven-rp",
       "covered": false,
       "developer": "Brookhaven by Voldex",
       "placeId": "4924922222",
       "universeId": "1686885941",
-      "playing": 574078,
-      "players": "574K playing",
+      "playing": 580696,
+      "players": "581K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 4,
-      "name": "Blox Fruits",
-      "slug": "blox-fruits",
+      "rank": 3,
+      "name": "Steal An Egg",
+      "slug": "steal-an-egg",
       "covered": true,
-      "developer": "Gamer Robot Inc",
-      "placeId": "2753915549",
-      "universeId": "994732206",
-      "playing": 422640,
-      "players": "423K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/256/256/Image/Png/noFilter"
+      "developer": "and Collect Rare Pets",
+      "placeId": "107778070777162",
+      "universeId": "10563114921",
+      "playing": 551243,
+      "players": "551K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "name": "99 Nights in the Forest",
+      "slug": "99-nights-in-the-forest",
+      "covered": false,
+      "developer": "Grandma's Favourite Games",
+      "placeId": "79546208627805",
+      "universeId": "7326934954",
+      "playing": 408215,
+      "players": "408K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
     },
     {
       "rank": 5,
@@ -57,8 +57,8 @@
       "developer": "Nikilis",
       "placeId": "142823291",
       "universeId": "66654135",
-      "playing": 398290,
-      "players": "398K playing",
+      "playing": 393538,
+      "players": "394K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     },
     {
@@ -69,45 +69,45 @@
       "developer": "Uplift Games",
       "placeId": "920587237",
       "universeId": "383310974",
-      "playing": 335983,
-      "players": "336K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-7c908af4bfc5915c67737ffd1a6c5a56/256/256/Image/Png/noFilter"
+      "playing": 308451,
+      "players": "308K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-6f4b2c2c7f95accc01e92837e1cce9c6/256/256/Image/Png/noFilter"
     },
     {
       "rank": 7,
-      "name": "Throw An Egg Into Space",
-      "slug": "throw-an-egg-into-space",
-      "covered": false,
-      "developer": "Port Studioz",
-      "placeId": "128516664027669",
-      "universeId": "10775691788",
-      "playing": 331294,
-      "players": "331K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-827c788519fd7b04dd03dba4e10797e1/256/256/Image/Png/noFilter"
+      "name": "Blox Fruits",
+      "slug": "blox-fruits",
+      "covered": true,
+      "developer": "Gamer Robot Inc",
+      "placeId": "2753915549",
+      "universeId": "994732206",
+      "playing": 287163,
+      "players": "287K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/256/256/Image/Png/noFilter"
     },
     {
       "rank": 8,
+      "name": "Steal a Brainrot",
+      "slug": "steal-a-brainrot",
+      "covered": false,
+      "developer": "BRAZILIAN SPYDER",
+      "placeId": "109983668079237",
+      "universeId": "7709344486",
+      "playing": 252453,
+      "players": "252K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-96c20cb8e53f2941091f39ca7fc154b8/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
       "name": "Snipe For Animals",
       "slug": "snipe-for-animals",
       "covered": false,
       "developer": "Marde Studios",
       "placeId": "134649509355224",
       "universeId": "10776692342",
-      "playing": 303048,
-      "players": "303K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-e29b6e902392e30cb22c09c80d6cbb97/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 9,
-      "name": "99 Nights in the Forest",
-      "slug": "99-nights-in-the-forest",
-      "covered": false,
-      "developer": "Grandma's Favourite Games",
-      "placeId": "79546208627805",
-      "universeId": "7326934954",
-      "playing": 252966,
-      "players": "253K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
+      "playing": 243957,
+      "players": "244K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-b8aff7c90ed29b16c5c7984b2bcd4dd2/256/256/Image/Png/noFilter"
     },
     {
       "rank": 10,
@@ -117,8 +117,8 @@
       "developer": "Nosniy Games",
       "placeId": "17625359962",
       "universeId": "6035872082",
-      "playing": 240863,
-      "players": "241K playing",
+      "playing": 235726,
+      "players": "236K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/256/256/Image/Png/noFilter"
     }
   ]
