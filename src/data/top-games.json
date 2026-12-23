@@ -9,8 +9,8 @@
       "developer": "FairsGames",
       "placeId": "127888232241302",
       "universeId": "10774764208",
-      "playing": 1137418,
-      "players": "1.1M playing",
+      "playing": 1151256,
+      "players": "1.2M playing",
       "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/256/256/Image/Png/noFilter"
     },
     {
@@ -21,8 +21,8 @@
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 553194,
-      "players": "553K playing",
+      "playing": 793644,
+      "players": "794K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/256/256/Image/Png/noFilter"
     },
     {
@@ -33,8 +33,8 @@
       "developer": "Gamer Robot Inc",
       "placeId": "2753915549",
       "universeId": "994732206",
-      "playing": 443922,
-      "players": "444K playing",
+      "playing": 568571,
+      "players": "569K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/256/256/Image/Png/noFilter"
     },
     {
@@ -45,8 +45,8 @@
       "developer": "Brookhaven by Voldex",
       "placeId": "4924922222",
       "universeId": "1686885941",
-      "playing": 300988,
-      "players": "301K playing",
+      "playing": 497218,
+      "players": "497K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-a72f8b3d58584246a52a6d75a6e1649d/256/256/Image/Png/noFilter"
     },
     {
@@ -57,21 +57,21 @@
       "developer": "Nikilis",
       "placeId": "142823291",
       "universeId": "66654135",
-      "playing": 280438,
-      "players": "280K playing",
+      "playing": 392559,
+      "players": "393K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     },
     {
       "rank": 6,
-      "name": "Adopt Me!",
-      "slug": "adopt-me",
+      "name": "Chop a Tree and Grow an Egg",
+      "slug": "chop-a-tree-and-grow-an-egg",
       "covered": false,
-      "developer": "Uplift Games",
-      "placeId": "920587237",
-      "universeId": "383310974",
-      "playing": 171598,
-      "players": "172K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/256/256/Image/Png/noFilter"
+      "developer": "CloudyHouse Studio",
+      "placeId": "86473586185495",
+      "universeId": "10774649708",
+      "playing": 265640,
+      "players": "266K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-a40fcafb6978d6036642bff1f7910e78/256/256/Image/Png/noFilter"
     },
     {
       "rank": 7,
@@ -81,45 +81,45 @@
       "developer": "Grandma's Favourite Games",
       "placeId": "79546208627805",
       "universeId": "7326934954",
-      "playing": 164999,
-      "players": "165K playing",
+      "playing": 254826,
+      "players": "255K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
     },
     {
       "rank": 8,
-      "name": "Chop a Tree and Grow an Egg",
-      "slug": "chop-a-tree-and-grow-an-egg",
+      "name": "RIVALS",
+      "slug": "rivals",
       "covered": false,
-      "developer": "CloudyHouse Studio",
-      "placeId": "86473586185495",
-      "universeId": "10774649708",
-      "playing": 163265,
-      "players": "163K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-a40fcafb6978d6036642bff1f7910e78/256/256/Image/Png/noFilter"
+      "developer": "Nosniy Games",
+      "placeId": "17625359962",
+      "universeId": "6035872082",
+      "playing": 243036,
+      "players": "243K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/256/256/Image/Png/noFilter"
     },
     {
       "rank": 9,
+      "name": "Adopt Me!",
+      "slug": "adopt-me",
+      "covered": false,
+      "developer": "Uplift Games",
+      "placeId": "920587237",
+      "universeId": "383310974",
+      "playing": 225413,
+      "players": "225K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
       "name": "Snipe For Animals",
       "slug": "snipe-for-animals",
       "covered": false,
       "developer": "Marde Studios",
       "placeId": "134649509355224",
       "universeId": "10776692342",
-      "playing": 160770,
-      "players": "161K playing",
+      "playing": 207124,
+      "players": "207K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-b8aff7c90ed29b16c5c7984b2bcd4dd2/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 10,
-      "name": "Fisch",
-      "slug": "fisch",
-      "covered": false,
-      "developer": "Fisching",
-      "placeId": "16732694052",
-      "universeId": "5750914919",
-      "playing": 149860,
-      "players": "150K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-fa72fc06a6523574f90eed402e8c4231/256/256/Image/Png/noFilter"
     }
   ]
 }
