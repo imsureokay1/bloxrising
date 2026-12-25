@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "games": [
     {
       "rank": 1,
-      "name": "Anime Pixel Legends",
-      "slug": "anime-pixel-legends",
-      "covered": false,
-      "developer": "FairsGames",
-      "placeId": "127888232241302",
-      "universeId": "10774764208",
-      "playing": 1117296,
-      "players": "1.1M playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 2,
-      "name": "Blox Fruits",
-      "slug": "blox-fruits",
-      "covered": true,
-      "developer": "Gamer Robot Inc",
-      "placeId": "2753915549",
-      "universeId": "994732206",
-      "playing": 772764,
-      "players": "773K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 3,
-      "name": "Fisch",
-      "slug": "fisch",
-      "covered": false,
-      "developer": "Fisching",
-      "placeId": "16732694052",
-      "universeId": "5750914919",
-      "playing": 579505,
-      "players": "580K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-10970fc95b5522474cb32b93d9973027/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 4,
       "name": "Steal An Egg",
       "slug": "steal-an-egg",
       "covered": true,
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 520964,
-      "players": "521K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-1b54adc9c227e5894476b71e153f5450/256/256/Image/Png/noFilter"
+      "playing": 2053509,
+      "players": "2.1M playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-e55eed6f709a22a7e4e0cc41c8d3e8c6/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 5,
-      "name": "Brookhaven RP",
-      "slug": "brookhaven-rp",
+      "rank": 2,
+      "name": "Anime Pixel Legends",
+      "slug": "anime-pixel-legends",
       "covered": false,
-      "developer": "Brookhaven by Voldex",
-      "placeId": "4924922222",
-      "universeId": "1686885941",
-      "playing": 480304,
-      "players": "480K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-59ed9bd6343f7940fe9ad9b955977504/256/256/Image/Png/noFilter"
+      "developer": "FairsGames",
+      "placeId": "127888232241302",
+      "universeId": "10774764208",
+      "playing": 1091711,
+      "players": "1.1M playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 6,
+      "rank": 3,
+      "name": "Blox Fruits",
+      "slug": "blox-fruits",
+      "covered": true,
+      "developer": "Gamer Robot Inc",
+      "placeId": "2753915549",
+      "universeId": "994732206",
+      "playing": 559167,
+      "players": "559K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
       "name": "Chop a Tree and Grow an Egg",
       "slug": "chop-a-tree-and-grow-an-egg",
       "covered": false,
       "developer": "CloudyHouse Studio",
       "placeId": "86473586185495",
       "universeId": "10774649708",
-      "playing": 388416,
-      "players": "388K playing",
+      "playing": 364173,
+      "players": "364K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-f4a7a8e855f6fb1a34e13607678e7b38/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "name": "Fisch",
+      "slug": "fisch",
+      "covered": false,
+      "developer": "Fisching",
+      "placeId": "16732694052",
+      "universeId": "5750914919",
+      "playing": 347407,
+      "players": "347K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-10970fc95b5522474cb32b93d9973027/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "name": "Brookhaven RP",
+      "slug": "brookhaven-rp",
+      "covered": false,
+      "developer": "Brookhaven by Voldex",
+      "placeId": "4924922222",
+      "universeId": "1686885941",
+      "playing": 263512,
+      "players": "264K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-59ed9bd6343f7940fe9ad9b955977504/256/256/Image/Png/noFilter"
     },
     {
       "rank": 7,
@@ -81,8 +81,8 @@
       "developer": "Uplift Games",
       "placeId": "920587237",
       "universeId": "383310974",
-      "playing": 370407,
-      "players": "370K playing",
+      "playing": 258245,
+      "players": "258K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-36b8b0ef2dc6037a4698801cc7ce4896/256/256/Image/Png/noFilter"
     },
     {
@@ -93,8 +93,8 @@
       "developer": "Nikilis",
       "placeId": "142823291",
       "universeId": "66654135",
-      "playing": 271966,
-      "players": "272K playing",
+      "playing": 200065,
+      "players": "200K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     },
     {
@@ -105,8 +105,8 @@
       "developer": "Nosniy Games",
       "placeId": "17625359962",
       "universeId": "6035872082",
-      "playing": 220550,
-      "players": "221K playing",
+      "playing": 147651,
+      "players": "148K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/256/256/Image/Png/noFilter"
     },
     {
@@ -117,8 +117,8 @@
       "developer": "Grandma's Favourite Games",
       "placeId": "79546208627805",
       "universeId": "7326934954",
-      "playing": 206362,
-      "players": "206K playing",
+      "playing": 122150,
+      "players": "122K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
     }
   ]
