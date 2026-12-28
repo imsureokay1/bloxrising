@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "games": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
       "developer": "FairsGames",
       "placeId": "127888232241302",
       "universeId": "10774764208",
-      "playing": 1189342,
+      "playing": 1201300,
       "players": "1.2M playing",
       "icon": "https://tr.rbxcdn.com/180DAY-ea13ff46baf800c8dd436b5a1ad4e252/256/256/Image/Png/noFilter"
     },
@@ -21,8 +21,8 @@
       "developer": "Gamer Robot Inc",
       "placeId": "2753915549",
       "universeId": "994732206",
-      "playing": 782119,
-      "players": "782K playing",
+      "playing": 1067267,
+      "players": "1.1M playing",
       "icon": "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/256/256/Image/Png/noFilter"
     },
     {
@@ -33,33 +33,33 @@
       "developer": "Nikilis",
       "placeId": "142823291",
       "universeId": "66654135",
-      "playing": 689229,
-      "players": "689K playing",
+      "playing": 607748,
+      "players": "608K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     },
     {
       "rank": 4,
-      "name": "Brookhaven RP",
-      "slug": "brookhaven-rp",
-      "covered": false,
-      "developer": "Brookhaven by Voldex",
-      "placeId": "4924922222",
-      "universeId": "1686885941",
-      "playing": 554128,
-      "players": "554K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-59ed9bd6343f7940fe9ad9b955977504/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 5,
       "name": "Steal An Egg",
       "slug": "steal-an-egg",
       "covered": true,
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 458284,
-      "players": "458K playing",
+      "playing": 472656,
+      "players": "473K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-7b7563bcfaa4958daf9ffe7bec50ae10/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "name": "Brookhaven RP",
+      "slug": "brookhaven-rp",
+      "covered": false,
+      "developer": "Brookhaven by Voldex",
+      "placeId": "4924922222",
+      "universeId": "1686885941",
+      "playing": 436912,
+      "players": "437K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-59ed9bd6343f7940fe9ad9b955977504/256/256/Image/Png/noFilter"
     },
     {
       "rank": 6,
@@ -69,33 +69,33 @@
       "developer": "Uplift Games",
       "placeId": "920587237",
       "universeId": "383310974",
-      "playing": 431148,
-      "players": "431K playing",
+      "playing": 412126,
+      "players": "412K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-36b8b0ef2dc6037a4698801cc7ce4896/256/256/Image/Png/noFilter"
     },
     {
       "rank": 7,
-      "name": "99 Nights in the Forest",
-      "slug": "99-nights-in-the-forest",
-      "covered": false,
-      "developer": "Grandma's Favourite Games",
-      "placeId": "79546208627805",
-      "universeId": "7326934954",
-      "playing": 242178,
-      "players": "242K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 8,
       "name": "Fisch",
       "slug": "fisch",
       "covered": false,
       "developer": "Fisching",
       "placeId": "16732694052",
       "universeId": "5750914919",
-      "playing": 240530,
-      "players": "241K playing",
+      "playing": 215615,
+      "players": "216K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-10970fc95b5522474cb32b93d9973027/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "name": "Chop a Tree and Grow an Egg",
+      "slug": "chop-a-tree-and-grow-an-egg",
+      "covered": false,
+      "developer": "CloudyHouse Studio",
+      "placeId": "86473586185495",
+      "universeId": "10774649708",
+      "playing": 214957,
+      "players": "215K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-1e2ddabde32d4d0a0247d4bcd8cdc8be/256/256/Image/Png/noFilter"
     },
     {
       "rank": 9,
@@ -105,21 +105,21 @@
       "developer": "Onett",
       "placeId": "1537690962",
       "universeId": "601130232",
-      "playing": 232024,
-      "players": "232K playing",
+      "playing": 209455,
+      "players": "209K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-27876377608cefbf097299b332601ae6/256/256/Image/Png/noFilter"
     },
     {
       "rank": 10,
-      "name": "RIVALS",
-      "slug": "rivals",
+      "name": "99 Nights in the Forest",
+      "slug": "99-nights-in-the-forest",
       "covered": false,
-      "developer": "Nosniy Games",
-      "placeId": "17625359962",
-      "universeId": "6035872082",
-      "playing": 225391,
-      "players": "225K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-14ed4e2a2c6a39a7e1adeb6e150e1391/256/256/Image/Png/noFilter"
+      "developer": "Grandma's Favourite Games",
+      "placeId": "79546208627805",
+      "universeId": "7326934954",
+      "playing": 182806,
+      "players": "183K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
     }
   ]
 }
