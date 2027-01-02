@@ -9,9 +9,9 @@
       "developer": "FairsGames",
       "placeId": "127888232241302",
       "universeId": "10774764208",
-      "playing": 1132674,
-      "players": "1.1M playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-655bcf0c805bc17561c5ff6b0e46ab1c/256/256/Image/Png/noFilter"
+      "playing": 1174441,
+      "players": "1.2M playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-84a6c895fdb6d8a73641608214830b07/256/256/Image/Png/noFilter"
     },
     {
       "rank": 2,
@@ -21,8 +21,8 @@
       "developer": "Gamer Robot Inc",
       "placeId": "2753915549",
       "universeId": "994732206",
-      "playing": 797332,
-      "players": "797K playing",
+      "playing": 925408,
+      "players": "925K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/256/256/Image/Png/noFilter"
     },
     {
@@ -33,9 +33,9 @@
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 672099,
-      "players": "672K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-fcf658a81fe5e39e6880dc7687aa9871/256/256/Image/Png/noFilter"
+      "playing": 852228,
+      "players": "852K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-aef43d8fea0ff5400f89ee8d74c271ed/256/256/Image/Png/noFilter"
     },
     {
       "rank": 4,
@@ -45,81 +45,81 @@
       "developer": "Brookhaven by Voldex",
       "placeId": "4924922222",
       "universeId": "1686885941",
-      "playing": 351150,
-      "players": "351K playing",
+      "playing": 501240,
+      "players": "501K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-ab43030cbcb4fd303de0626792acc93f/256/256/Image/Png/noFilter"
     },
     {
       "rank": 5,
+      "name": "Snipe For Animals",
+      "slug": "snipe-for-animals",
+      "covered": false,
+      "developer": "Marde Studios",
+      "placeId": "134649509355224",
+      "universeId": "10776692342",
+      "playing": 462384,
+      "players": "462K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-9f6a8d2995771057cb20c8cca0c92031/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "name": "Chop a Tree and Grow an Egg",
+      "slug": "chop-a-tree-and-grow-an-egg",
+      "covered": false,
+      "developer": "CloudyHouse Studio",
+      "placeId": "86473586185495",
+      "universeId": "10774649708",
+      "playing": 386401,
+      "players": "386K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-09e3965ea32c279d6cced9cdcf76c446/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
       "name": "Murder Mystery 2",
       "slug": "murder-mystery-2",
       "covered": false,
       "developer": "Nikilis",
       "placeId": "142823291",
       "universeId": "66654135",
-      "playing": 252161,
-      "players": "252K playing",
+      "playing": 301240,
+      "players": "301K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 6,
-      "name": "Adopt Me!",
-      "slug": "adopt-me",
-      "covered": false,
-      "developer": "Uplift Games",
-      "placeId": "920587237",
-      "universeId": "383310974",
-      "playing": 230452,
-      "players": "230K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-65979d235f6f39b8609e08ce5a56d2c4/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "name": "Bee Swarm Simulator",
       "slug": "bee-swarm-simulator",
       "covered": false,
       "developer": "Onett",
       "placeId": "1537690962",
       "universeId": "601130232",
-      "playing": 228366,
-      "players": "228K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-27876377608cefbf097299b332601ae6/256/256/Image/Png/noFilter"
+      "playing": 283661,
+      "players": "284K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-5281f8d2007dcdf40f7d98a6f2fa1013/256/256/Image/Png/noFilter"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "99 Nights in the Forest",
       "slug": "99-nights-in-the-forest",
       "covered": false,
       "developer": "Grandma's Favourite Games",
       "placeId": "79546208627805",
       "universeId": "7326934954",
-      "playing": 206541,
-      "players": "207K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 9,
-      "name": "RIVALS",
-      "slug": "rivals",
-      "covered": false,
-      "developer": "Nosniy Games",
-      "placeId": "17625359962",
-      "universeId": "6035872082",
-      "playing": 162264,
-      "players": "162K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-14ed4e2a2c6a39a7e1adeb6e150e1391/256/256/Image/Png/noFilter"
+      "playing": 267913,
+      "players": "268K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-4ee4e83ac15a2ed4cb549a88d4ffd8ca/256/256/Image/Png/noFilter"
     },
     {
       "rank": 10,
-      "name": "CALAMITY",
-      "slug": "calamity",
+      "name": "Adopt Me!",
+      "slug": "adopt-me",
       "covered": false,
-      "developer": "Sushi Deluxe Studios",
-      "placeId": "113191753203169",
-      "universeId": "10771959469",
-      "playing": 155652,
-      "players": "156K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-cb6e45cf4e47a8803460b1c48e3fb38b/256/256/Image/Png/noFilter"
+      "developer": "Uplift Games",
+      "placeId": "920587237",
+      "universeId": "383310974",
+      "playing": 242494,
+      "players": "242K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-65979d235f6f39b8609e08ce5a56d2c4/256/256/Image/Png/noFilter"
     }
   ]
 }
