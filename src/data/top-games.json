@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "games": [
     {
       "rank": 1,
@@ -9,9 +9,9 @@
       "developer": "FairsGames",
       "placeId": "127888232241302",
       "universeId": "10774764208",
-      "playing": 1085883,
+      "playing": 1132674,
       "players": "1.1M playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-4e810fa4baadd2c81ea2709ca5d3ce80/256/256/Image/Png/noFilter"
+      "icon": "https://tr.rbxcdn.com/180DAY-655bcf0c805bc17561c5ff6b0e46ab1c/256/256/Image/Png/noFilter"
     },
     {
       "rank": 2,
@@ -21,33 +21,33 @@
       "developer": "Gamer Robot Inc",
       "placeId": "2753915549",
       "universeId": "994732206",
-      "playing": 550421,
-      "players": "550K playing",
+      "playing": 797332,
+      "players": "797K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/256/256/Image/Png/noFilter"
     },
     {
       "rank": 3,
-      "name": "Brookhaven RP",
-      "slug": "brookhaven-rp",
-      "covered": false,
-      "developer": "Brookhaven by Voldex",
-      "placeId": "4924922222",
-      "universeId": "1686885941",
-      "playing": 453590,
-      "players": "454K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-ab43030cbcb4fd303de0626792acc93f/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 4,
       "name": "Steal An Egg",
       "slug": "steal-an-egg",
       "covered": true,
       "developer": "and Collect Rare Pets",
       "placeId": "107778070777162",
       "universeId": "10563114921",
-      "playing": 402931,
-      "players": "403K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-8d0943073a05e75f0cffb6f1aa5aa971/256/256/Image/Png/noFilter"
+      "playing": 672099,
+      "players": "672K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-fcf658a81fe5e39e6880dc7687aa9871/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "name": "Brookhaven RP",
+      "slug": "brookhaven-rp",
+      "covered": false,
+      "developer": "Brookhaven by Voldex",
+      "placeId": "4924922222",
+      "universeId": "1686885941",
+      "playing": 351150,
+      "players": "351K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-ab43030cbcb4fd303de0626792acc93f/256/256/Image/Png/noFilter"
     },
     {
       "rank": 5,
@@ -57,8 +57,8 @@
       "developer": "Nikilis",
       "placeId": "142823291",
       "universeId": "66654135",
-      "playing": 337061,
-      "players": "337K playing",
+      "playing": 252161,
+      "players": "252K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/256/256/Image/Png/noFilter"
     },
     {
@@ -69,8 +69,8 @@
       "developer": "Uplift Games",
       "placeId": "920587237",
       "universeId": "383310974",
-      "playing": 243026,
-      "players": "243K playing",
+      "playing": 230452,
+      "players": "230K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-65979d235f6f39b8609e08ce5a56d2c4/256/256/Image/Png/noFilter"
     },
     {
@@ -81,45 +81,45 @@
       "developer": "Onett",
       "placeId": "1537690962",
       "universeId": "601130232",
-      "playing": 225743,
-      "players": "226K playing",
+      "playing": 228366,
+      "players": "228K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-27876377608cefbf097299b332601ae6/256/256/Image/Png/noFilter"
     },
     {
       "rank": 8,
-      "name": "CALAMITY",
-      "slug": "calamity",
-      "covered": false,
-      "developer": "Sushi Deluxe Studios",
-      "placeId": "113191753203169",
-      "universeId": "10771959469",
-      "playing": 193235,
-      "players": "193K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-cb6e45cf4e47a8803460b1c48e3fb38b/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 9,
-      "name": "Thrift Off!",
-      "slug": "thrift-off",
-      "covered": false,
-      "developer": "Thrift Alchemy",
-      "placeId": "111608858745844",
-      "universeId": "10779859122",
-      "playing": 185134,
-      "players": "185K playing",
-      "icon": "https://tr.rbxcdn.com/180DAY-34b487725100fee75319d16372b3487a/256/256/Image/Png/noFilter"
-    },
-    {
-      "rank": 10,
       "name": "99 Nights in the Forest",
       "slug": "99-nights-in-the-forest",
       "covered": false,
       "developer": "Grandma's Favourite Games",
       "placeId": "79546208627805",
       "universeId": "7326934954",
-      "playing": 179108,
-      "players": "179K playing",
+      "playing": 206541,
+      "players": "207K playing",
       "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "name": "RIVALS",
+      "slug": "rivals",
+      "covered": false,
+      "developer": "Nosniy Games",
+      "placeId": "17625359962",
+      "universeId": "6035872082",
+      "playing": 162264,
+      "players": "162K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-14ed4e2a2c6a39a7e1adeb6e150e1391/256/256/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "name": "CALAMITY",
+      "slug": "calamity",
+      "covered": false,
+      "developer": "Sushi Deluxe Studios",
+      "placeId": "113191753203169",
+      "universeId": "10771959469",
+      "playing": 155652,
+      "players": "156K playing",
+      "icon": "https://tr.rbxcdn.com/180DAY-cb6e45cf4e47a8803460b1c48e3fb38b/256/256/Image/Png/noFilter"
     }
   ]
 }
